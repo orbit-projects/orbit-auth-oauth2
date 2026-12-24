@@ -4,6 +4,8 @@ Notable user-facing changes are recorded here.
 
 ## Unreleased
 
+- Install the built wheel and source distribution into isolated targets and import the installed
+  package in CI.
 - Document local workspace installation for the unpublished OAuth2 adapter.
 - Add provider-neutral authorization-code flow orchestration with single-use state, S256 PKCE,
   optional OIDC nonce and claim binding, and an externally supplied atomic transaction store.
