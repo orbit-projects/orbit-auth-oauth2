@@ -26,8 +26,10 @@ live authorization server, client registration, or provider-specific consent and
 ## Release readiness
 
 Orbit Auth OAuth2 is an unpublished `0.1.0` alpha package. The upstream repository has no version
-tag or GitHub release. CI builds a wheel and source distribution but has no package-publishing job;
-artifact creation alone does not establish installation from built files or release provenance.
+tag or GitHub release. CI installs the wheel and source distribution into separate temporary
+targets without resolving dependencies and verifies imports from both archives. It has no
+package-publishing job; archive installation checks do not establish installation against separately
+released Auth/Core versions or release provenance.
 
 Before a first release:
 
