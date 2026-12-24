@@ -4,6 +4,7 @@ Notable user-facing changes are recorded here.
 
 ## Unreleased
 
+- Document local workspace installation for the unpublished OAuth2 adapter.
 - Add provider-neutral authorization-code flow orchestration with single-use state, S256 PKCE,
   optional OIDC nonce and claim binding, and an externally supplied atomic transaction store.
 - Require a high-entropy session binding for callbacks and refuse OIDC identity unless a configured

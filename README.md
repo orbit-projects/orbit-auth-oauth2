@@ -8,8 +8,11 @@ refuses OIDC identity unless a cryptographic ID-token verifier is configured. Ca
 remain the generated 43-character base64url value; malformed or transformed values are rejected
 before storage lookup.
 
+The package has not been published to PyPI. From the Orbit workspace root, install the local Auth
+and OAuth2 checkouts:
+
 ```bash
-pip install orbit-auth orbit-auth-oauth2
+python -m pip install -e ./orbit-auth -e ./orbit-auth-oauth2
 ```
 
 ## Boundaries
