@@ -17,11 +17,11 @@ mypy
 
 Optional SDKs and live-service tests are described by the package README. Do not run an opt-in live test against a shared or production service unless its own documentation explicitly supports that use.
 
-The current local quality matrix passes on CPython 3.11, 3.12, 3.13, and 3.14: all 31 tests, Ruff
-lint and format checks, strict mypy, dependency audits, and wheel/sdist builds pass on each
-interpreter. Editable Core and Auth distributions are skipped by pip-audit and are audited in their
-own repositories. It exercises deterministic local protocol and callback cases; it does not verify a
-live authorization server, client registration, or provider-specific consent and logout behavior.
+No current test, build, type-check, or dependency-audit result is recorded in this guide. Run the
+commands above against the revision under review. Editable Core and Auth distributions are skipped
+by pip-audit and are audited in their own repositories. Local protocol and callback tests do not
+verify a live authorization server, client registration, or provider-specific consent and logout
+behavior.
 
 ## Release readiness
 
