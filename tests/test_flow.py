@@ -153,7 +153,7 @@ async def test_begin_generates_strong_state_and_s256_pkce() -> None:
 
     request = provider.request
     assert request is not None
-    assert 43 <= len(start.state) <= 512
+    assert len(start.state) == 43
     assert request.state == start.state
     assert request.code_challenge_method == "S256"
     assert request.code_challenge is not None
@@ -466,6 +466,7 @@ async def test_code_is_not_retried_after_cancellation() -> None:
     ("kwargs", "message"),
     [
         ({"state": "short", "code": "x"}, "state is invalid"),
+        ({"state": "s" * 44, "code": "x"}, "state is invalid"),
         ({"state": "é" * 43, "code": "x"}, "state is invalid"),
         ({"state": "!" * 43, "code": "x"}, "state is invalid"),
         ({"state": "s" * 16, "code": "bad\ncode"}, "authorization code is invalid"),
