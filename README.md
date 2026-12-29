@@ -41,10 +41,8 @@ state failures are exposed as generic typed errors; provider descriptions and ra
 not retained in exception text. Authorization codes are not retried after transaction consumption;
 start a new login after cancellation or a network failure.
 
-This is an **unpublished alpha review candidate**, not a release. The declared runtime range is
-CPython 3.11 through 3.14. Run the documented checks on the exact revision under review; this
-README does not record current test, build, or dependency-audit results. Hosted CI and live
-identity-provider validation are separate release gates.
+This package is alpha and its API may change. It supports CPython 3.11 through 3.14. Hosted CI and
+live identity-provider validation are separate release gates.
 This package currently has no Redis/database store, HTTP client, concrete OIDC verifier, or vendor
 adapter. Production use requires independently reviewed adapters and deployment-specific state-store
 protection, redirect URI registration, cookie/session binding, CSRF policy, key rotation, and

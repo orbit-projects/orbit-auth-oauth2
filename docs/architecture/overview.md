@@ -22,13 +22,6 @@ The following dependency declarations come from the checked-in manifests. Option
 
 Declared dependencies do not mean that optional providers or services are bundled with this package.
 
-## Implementation layout
-
-Representative implementation files in this checkout:
-
-- `src/orbit_auth_oauth2/__init__.py`
-- `src/orbit_auth_oauth2/flow.py`
-
 ## Flow and trust boundaries
 
 The application owns the HTTP routes and browser session. The capability owns protocol-neutral
