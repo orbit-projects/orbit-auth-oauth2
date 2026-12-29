@@ -8,9 +8,7 @@ issuer is configured, and an S256 PKCE challenge. It stores the verifier in a sh
 transaction store, atomically consumes callback state once, exchanges the authorization code, and
 refuses OIDC identity unless a cryptographic ID-token verifier is configured.
 
-```bash
-pip install orbit-auth orbit-auth-oauth2
-```
+Install Orbit Auth and this adapter from the package sources configured for your application.
 
 ## Declared dependencies
 
