@@ -25,16 +25,13 @@ behavior.
 
 ## Release readiness
 
-Orbit Auth OAuth2 is an unpublished `0.1.0` alpha package. The upstream repository has no version
-tag or GitHub release. CI installs the wheel and source distribution into separate temporary
-targets without resolving dependencies and verifies imports from both archives. It has no
-package-publishing job; archive installation checks do not establish installation against separately
-released Auth/Core versions or release provenance.
+The CI workflow installs the wheel and source distribution into separate temporary targets without
+resolving dependencies and verifies imports from both archives. Those checks do not establish
+installation against separately released Auth/Core dependencies or release provenance.
 
 Before a first release:
 
-- Update the project version and replace the `Unreleased` changelog heading with a dated entry.
-  Review the CPython range, Orbit Auth dependency bound, and packaged README.
+- Review the declared CPython range, Orbit Auth dependency bound, and packaged README.
 - Require the hosted CPython 3.11–3.14 matrix, dependency audit, and wheel/source builds on the exact
   release commit.
 - Install and exercise both built distributions in a clean environment against released Orbit Auth
@@ -43,12 +40,7 @@ Before a first release:
   policy, configured ID-token verification and nonce/claim handling, and the external transaction
   store's atomicity and retention guarantees. Use controlled fake transports for default CI; verify
   any provider-specific behavior separately without using production identities.
-- Add and review a protected publishing workflow with build provenance and short-lived credentials,
-  such as trusted publishing with OIDC where the registry supports it. Verify registry ownership and
-  release permissions before enabling publication.
-
-Until those gates and the publishing workflow are in place, do not publish from a local checkout or
-describe this package as a published release.
+- Review release permissions and artifact provenance through the project's release process.
 
 ## Contribution expectations
 
