@@ -8,9 +8,6 @@ refuses OIDC identity unless a cryptographic ID-token verifier is configured. Ca
 remain the generated 43-character base64url value; malformed or transformed values are rejected
 before storage lookup.
 
-The package is not currently distributed. Installation instructions will be added when a supported
-distribution is available.
-
 ## Boundaries
 
 This capability package owns the flow contract and security invariants. An application supplies an

@@ -4,6 +4,7 @@ Notable user-facing changes are recorded here.
 
 ## Unreleased
 
+- Remove current distribution-status wording and a registry-specific installation command.
 - Remove outdated local test and build results from release guidance.
 - Install the built wheel and source distribution into isolated targets and import the installed
   package in CI.
