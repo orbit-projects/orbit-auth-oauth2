@@ -10,16 +10,6 @@ refuses OIDC identity unless a cryptographic ID-token verifier is configured.
 
 Install Orbit Auth and this adapter from the package sources configured for your application.
 
-## Declared dependencies
-
-The following dependency declarations come from the checked-in manifests. Optional groups and development dependencies are called out separately.
-
-### `pyproject.toml`
-- `orbit-auth>=0.1.0a1,<0.2`
-- Optional `dev` group: `pytest>=8,<10`, `pytest-asyncio>=0.24,<2`, `ruff>=0.8,<1`, `mypy>=1.13,<2`.
-
-Declared dependencies do not mean that optional providers or services are bundled with this package.
-
 ## Flow and trust boundaries
 
 The application owns the HTTP routes and browser session. The capability owns protocol-neutral
@@ -59,5 +49,5 @@ the capability makes no network requests itself.
 
 The [package README](../../README.md) documents installation, composition, storage requirements,
 and release limitations. The [security guide](../security/overview.md) documents the threat
-boundaries and deployment responsibilities. Public Python contracts are in
-`src/orbit_auth_oauth2/flow.py`; they supplement, rather than replace, the behavioral guides.
+boundaries and deployment responsibilities. The README and behavioral guides describe the public API
+and its limits.
